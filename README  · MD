@@ -1,0 +1,22 @@
+# SHWASH – Car Detailing Austin (SEO Page)
+
+Static, single-page site for the keyword **car detailing austin**.
+
+## Files
+- `index.html` – luxury, animated page with a 1000+ word semantic article
+- `robots.txt` – allows all crawlers, points to the sitemap
+- `sitemap.xml` – lists the homepage and /austin-tx
+- `README.md` – this file
+
+## SEO setup
+- Title, meta description and canonical tag use the target keyword
+- One H1, with H2/H3 sections beneath it
+- Image alt text, responsive images and lazy loading
+- JSON-LD: AutoDetailing and FAQPage schema
+- Anchor text **Go Here** links to https://www.shwash.co/austin-tx once, in the second paragraph only
+- No phone number or call button
+
+## Deploy
+Upload all four files to the site root so they resolve at
+`https://www.shwash.co/`, `/robots.txt` and `/sitemap.xml`.
+Then submit the sitemap in Google Search Console.
